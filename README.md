@@ -4,7 +4,7 @@
 
 *Full Stack Developer who builds fast, clean and polished web apps, from idea to deployment.*
 
-➤ Tech Lead at [GameLiminals](https://gameliminals.vercel.app)<br>  
+➤ Tech Lead at [GameLiminals](https://gameliminals.vercel.app)  
 ➤ Google Student Ambassador 2026<br>
 ➤ Currently Building [Liminova 2027](https://liminova.tech) 12 Hrs National Game Jam.<br> 
 ➤ Main Website Developer at [VibeForge 1.0](https://vibeforge-1-0.tech) Hackathon  
